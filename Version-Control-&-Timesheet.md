@@ -21,4 +21,10 @@ In case the history of GitHub and the screenshot of the history from Plastic SCM
 
 ![Figure 5 - Commits - Newer](https://user-images.githubusercontent.com/78701018/221135304-6d9f8cda-b31f-483f-9af0-84233a90946f.png)
 > _Figure 5 - Commits - Newer (GitHub)_
+
+![Figure 6 - Wiki commits - Older](https://user-images.githubusercontent.com/78701018/227354585-0f4af321-5dfb-4440-965b-6fc59542aea1.png)
+> _Figure 6 - Commits - Older (Wiki)_
+
+![Figure 7 - Wiki commits - Newer](https://user-images.githubusercontent.com/78701018/227355087-656635e9-1f79-45c8-b9e5-d78087e074de.png)
+> _Figure 7 - Commits - Newer (Wiki)_
 ***
